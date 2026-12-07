@@ -1,0 +1,6 @@
+{
+  "name": "long-task-guard",
+  "displayName": "Long Task Guard",
+  "version": "1.0.0",
+  "description": "预判超长任务会话崩溃风险，自动分段执行、逐段落盘与断点续跑。"
+}
